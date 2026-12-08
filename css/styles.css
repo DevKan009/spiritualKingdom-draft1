@@ -285,6 +285,19 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .load .btn-line { min-width: 220px; }
 .empty { padding: 32px 0; color: var(--muted); text-align: center; }
 
+/* ---------- Founder ---------- */
+.founder { background: var(--ink); color: #cfcfcf; padding: 104px 0; }
+.founder-grid { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 480px); justify-content: center; align-items: center; gap: 96px; }
+.founder-photo { position: relative; isolation: isolate; }
+.founder-photo::before { content: ""; position: absolute; inset: -16px; z-index: -1; border: 1px solid #f0df2199; border-radius: 50% 50% 28px 28px / 40.6% 40.6% 28px 28px; }
+.founder-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 50% 50% 14px 14px / 40% 40% 14px 14px; }
+.founder h2 { color: var(--cream); font: 400 56px/1.1 var(--serif); text-wrap: balance; }
+.founder-role { margin-top: 10px; color: var(--yellow); font-weight: 500; }
+.founder-text .founder-line { margin: 36px 0 18px; color: var(--cream); font: 400 26px/1.35 var(--serif); }
+.founder-text p + p { margin-top: 14px; }
+.founder-text .founder-line + p { margin-top: 0; }
+.founder-mark { width: 44px; height: auto; margin-top: 40px; }
+
 /* ---------- About, FAQ ---------- */
 .about { padding: 40px 0; background: var(--cream); text-align: center; font-size: 14px; }
 .about h2, .faq h2, .seo h2 { color: var(--ink); font: 400 32px/1.25 var(--serif); }
@@ -359,6 +372,12 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 
 /* ---------- Phone ---------- */
 @media (max-width: 700px) {
+  .founder { padding: 64px 0; }
+  .founder-grid { grid-template-columns: minmax(0, 340px); gap: 52px; text-align: center; }
+  .founder-photo { margin: 0 28px; }
+  .founder h2 { font-size: 36px; }
+  .founder-text .founder-line { margin-top: 24px; font-size: 21px; }
+  .founder-mark { margin: 28px auto 0; }
   .wrap { padding: 0 12px; }
   .announce { grid-template-columns: minmax(0, 1fr); min-height: 38px; font-size: 11px; }
   .announce .round-nav, .announce-social { display: none; }
